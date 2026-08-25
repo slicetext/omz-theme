@@ -3,7 +3,7 @@ ZSH_THEME_GIT_PROMPT_SUFFIX="%{$FG[002]%})%{$reset_color%}"
 ZSH_THEME_GIT_PROMPT_DIRTY="%{$FG[001]%}*%{$reset_color%}"
 ZSH_THEME_GIT_PROMPT_CLEAN=""
 conda_prompt(){
-  echo "$FG[006]conda: ($reset_color$CONDA_DEFAULT_ENV$FG[006]) $reset_color"
+  echo "$FG[006]conda: ($reset_color$CONDA_DEFAULT_ENV$FG[006])$reset_color"
 }
 prompt(){
     echo "%(!.# .$ )"
